@@ -1,0 +1,1 @@
+// This file is now obsolete. Please use Automate_Payment.js for the Suitelet logic.
